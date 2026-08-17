@@ -1,4 +1,4 @@
-# ProjectBrocolli architecture
+# ProjectBroccoli architecture
 
 ProjectBrocolli is a cross-platform local development bootstrapper. It turns a
 project specification into a verified runtime environment, installed project
