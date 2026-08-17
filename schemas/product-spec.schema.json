@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://projectbrocolli.dev/schemas/product-spec.schema.json",
+  "title": "ProjectBrocolli product specification",
+  "type": "object",
+  "required": ["runtimes"],
+  "properties": {
+    "name": { "type": "string" },
+    "runtimes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["version"],
+        "properties": {
+          "version": { "type": "string" },
+          "strategy": { "enum": ["latest-patch", "latest-lts", "latest", "system"] },
+          "provider": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "setup": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "run"],
+        "properties": {
+          "id": { "type": "string" },
+          "run": { "type": "string" },
+          "dependsOn": { "type": "array", "items": { "type": "string" } }
+        },
+        "additionalProperties": false
+      }
+    },
+    "commands": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["run"],
+        "properties": {
+          "run": { "type": "string" },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

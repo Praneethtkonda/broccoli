@@ -1,0 +1,10 @@
+{
+  "name": "go-server",
+  "runtimes": { "go": { "version": "1.25", "strategy": "latest-patch" } },
+  "setup": [{ "id": "modules", "run": "go mod download", "dependsOn": ["go"] }],
+  "commands": {
+    "dev": { "run": "go run .", "description": "Start the Go HTTP server" },
+    "build": { "run": "go build ./...", "description": "Build the server" },
+    "test": { "run": "go test ./...", "description": "Run tests" }
+  }
+}

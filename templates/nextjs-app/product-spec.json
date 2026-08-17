@@ -1,0 +1,10 @@
+{
+  "name": "nextjs-app",
+  "runtimes": { "node": { "version": "22", "strategy": "latest-lts" } },
+  "setup": [{ "id": "dependencies", "run": "npm install", "dependsOn": ["node"] }],
+  "commands": {
+    "dev": { "run": "npm run dev", "description": "Start the Next.js development server" },
+    "build": { "run": "npm run build", "description": "Create an optimized production build" },
+    "test": { "run": "npm test", "description": "Type-check the application" }
+  }
+}

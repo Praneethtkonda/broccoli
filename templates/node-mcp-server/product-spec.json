@@ -1,0 +1,9 @@
+{
+  "name": "node-mcp-server",
+  "runtimes": { "node": { "version": "22", "strategy": "latest-lts" } },
+  "setup": [{ "id": "dependencies", "run": "npm install", "dependsOn": ["node"] }],
+  "commands": {
+    "dev": { "run": "npm run dev", "description": "Start the MCP server over stdio" },
+    "test": { "run": "npm test", "description": "Check source syntax" }
+  }
+}

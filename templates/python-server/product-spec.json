@@ -1,0 +1,29 @@
+{
+  "name": "python-server",
+  "runtimes": {
+    "python": {
+      "version": "3.13",
+      "strategy": "latest-patch"
+    },
+    "uv": {
+      "version": "latest"
+    }
+  },
+  "setup": [
+    {
+      "id": "dependencies",
+      "run": "uv sync",
+      "dependsOn": ["python", "uv"]
+    }
+  ],
+  "commands": {
+    "dev": {
+      "run": "uv run uvicorn main:app --reload",
+      "description": "Start the FastAPI development server"
+    },
+    "test": {
+      "run": "uv run python -m compileall main.py",
+      "description": "Validate the FastAPI application module"
+    }
+  }
+}

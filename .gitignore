@@ -1,0 +1,57 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+
+# Local tool / cache state
+.bonfire/
+.cache/
+.temp/
+.tmp/
+tmp/
+logs/
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Go build and test output
+/bin/
+/dist/
+/build/
+coverage.out
+coverage.xml
+*.test
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Generated Go files
+*.sum
+# keep go.sum tracked; do not ignore it
+
+# Local artifacts
+*.bak
+*.orig
+
+# Node / tooling caches (in case templates are used locally)
+node_modules/
+.npm/
+.pnpm-store/
+
+# Python caches (in case tooling or templates use Python locally)
+__pycache__/
+.pytest_cache/
+.venv/
+venv/

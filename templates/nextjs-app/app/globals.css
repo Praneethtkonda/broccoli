@@ -1,0 +1,7 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #101413; color: #f3faf5; }
+main { max-width: 720px; margin: 0 auto; padding: 10rem 2rem; }
+p:first-child { color: #7ee787; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+h1 { font-size: clamp(2.4rem, 7vw, 4.8rem); margin: .3rem 0 1rem; }
+code { color: #7ee787; }

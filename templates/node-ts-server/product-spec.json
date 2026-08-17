@@ -1,0 +1,10 @@
+{
+  "name": "node-ts-server",
+  "runtimes": { "node": { "version": "22", "strategy": "latest-lts" } },
+  "setup": [{ "id": "dependencies", "run": "npm install", "dependsOn": ["node"] }],
+  "commands": {
+    "dev": { "run": "npm run dev", "description": "Start the TypeScript server" },
+    "build": { "run": "npm run build", "description": "Compile TypeScript" },
+    "test": { "run": "npm test", "description": "Type-check the project" }
+  }
+}
